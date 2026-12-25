@@ -3,7 +3,7 @@ import streamlit as st
 from google import genai
 
 st.title("My Study Assistant")
-key = st.text_input("API key", type="password")
+key = key = st.secrets["GEMINI_API_KEY"]
 
 # notebook to remember the chat
 if "chat" not in st.session_state:
